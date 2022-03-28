@@ -1,1 +1,1 @@
-Welcome to the buff-lab-inc.github.io wiki!
+[아침 데일리 회고](https://github.com/buff-lab-inc/buff-lab-inc.github.io/wiki/%EB%A7%A4%EC%9D%BC-%EC%95%84%EC%B9%A8-%ED%9A%8C%EA%B3%A0)
